@@ -1,37 +1,37 @@
-# Lähdetilastot (päivitetty 2026-12-06)
+# Lähdetilastot (päivitetty 2026-12-07)
 
 | Lähde | päiviä | uutisia | rikki | viimeksi tuotti |
 |---|---|---|---|---|
-| The Hacker News | 56 | 168 | 0 | 2026-12-06 |
-| BleepingComputer | 56 | 168 | 0 | 2026-12-06 |
-| Dark Reading | 56 | 168 | 0 | 2026-11-05 |
-| Hugging Face Blog | 56 | 168 | 0 | 2026-11-01 |
-| Google DeepMind Blog | 56 | 168 | 0 | - |
-| TechCrunch AI | 56 | 168 | 0 | - |
-| Open AI uutiset | 51 | 153 | 0 | - |
-| Open AI Blogi | 51 | 153 | 0 | - |
-| Mistral AI | 51 | 153 | 0 | - |
-| Tivi | 51 | 153 | 0 | - |
-| Iltalehti Bitti | 51 | 153 | 0 | - |
-| Uusiteknologia | 51 | 112 | 0 | - |
-| SANS ISC | 56 | 98 | 0 | 2026-11-02 |
+| The Hacker News | 57 | 171 | 0 | 2026-12-07 |
+| BleepingComputer | 57 | 171 | 0 | 2026-12-07 |
+| Dark Reading | 57 | 171 | 0 | 2026-11-05 |
+| Hugging Face Blog | 57 | 171 | 0 | 2026-11-01 |
+| Google DeepMind Blog | 57 | 171 | 0 | - |
+| TechCrunch AI | 57 | 171 | 0 | - |
+| Open AI uutiset | 52 | 156 | 0 | - |
+| Open AI Blogi | 52 | 156 | 0 | - |
+| Mistral AI | 52 | 156 | 0 | - |
+| Tivi | 52 | 156 | 0 | - |
+| Iltalehti Bitti | 52 | 156 | 0 | - |
+| Uusiteknologia | 52 | 115 | 0 | - |
+| SANS ISC | 57 | 100 | 0 | 2026-11-02 |
+| Kyberturvallisuuskeskus Tietoturva NYT | 27 | 81 | 0 | 2026-12-07 |
+| Kyberturvallisuuskeskus Päivittäinen Uutiskooste | 27 | 81 | 0 | 2026-12-07 |
+| Kyberturvallisuuskeskus Haavoittuvuudet | 27 | 81 | 0 | 2026-12-07 |
 | Kyberturvallisuuskeskus | 28 | 78 | 2 | 2026-11-05 |
-| Kyberturvallisuuskeskus Tietoturva NYT | 26 | 78 | 0 | 2026-12-06 |
-| Kyberturvallisuuskeskus Päivittäinen Uutiskooste | 26 | 78 | 0 | 2026-12-06 |
-| Kyberturvallisuuskeskus Haavoittuvuudet | 26 | 78 | 0 | 2026-12-06 |
-| Schneier on Security | 56 | 73 | 0 | 2026-11-02 |
-| MIT Technology Review AI | 50 | 62 | 0 | - |
-| Open AI uutuudet | 51 | 51 | 34 | - |
-| Microsoft Azure | 51 | 43 | 0 | - |
-| Krebs on Security | 56 | 41 | 0 | 2026-11-05 |
-| arXiv cs.AI (tekoäly) | 29 | 39 | 3 | - |
-| arXiv cs.CR (tietoturva) | 29 | 27 | 4 | - |
-| Kyberturvallisuuskeskus Varoitukset | 26 | 15 | 0 | 2026-11-10 |
+| Schneier on Security | 57 | 74 | 0 | 2026-11-02 |
+| MIT Technology Review AI | 51 | 63 | 0 | - |
+| Open AI uutuudet | 52 | 54 | 34 | - |
+| Microsoft Azure | 52 | 43 | 0 | - |
+| arXiv cs.AI (tekoäly) | 30 | 42 | 3 | - |
+| Krebs on Security | 57 | 41 | 0 | 2026-11-05 |
+| arXiv cs.CR (tietoturva) | 30 | 27 | 5 | - |
+| Kyberturvallisuuskeskus Varoitukset | 27 | 15 | 0 | 2026-11-10 |
 | Kyberturvallisuuskeskus päivittäiset uutiset | 2 | 6 | 0 | 2026-10-11 |
 | Kyberturvallisuuskeskus varoitukset | 2 | 6 | 0 | 2026-10-11 |
 | Kyberturvallisuuskeskus päivittäiset haavoittuvuuskooste | 2 | 4 | 0 | 2026-10-11 |
-| VentureBeat AI | 56 | 0 | 56 | - |
-| Tietoturva.fi | 34 | 0 | 34 | - |
-| Microsoft AI | 51 | 0 | 51 | - |
-| Mistral Uutiset | 51 | 0 | 51 | - |
-| IACR ePrint (kryptotutkimus) | 29 | 0 | 29 | - |
+| VentureBeat AI | 57 | 0 | 57 | - |
+| Tietoturva.fi | 35 | 0 | 35 | - |
+| Microsoft AI | 52 | 0 | 52 | - |
+| Mistral Uutiset | 52 | 0 | 52 | - |
+| IACR ePrint (kryptotutkimus) | 30 | 0 | 30 | - |
